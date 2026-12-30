@@ -1,6 +1,16 @@
 {
   "id": "paseo-eldritch",
   "name": "Eldritch",
+  "description": "Eldritch themes inspired by Lovecraftian horror: Cthulhu and Abyss (dark) and Dusk (light).",
+  "icon": "images/icon.png",
+  "media": [
+    "images/cthulhu-diff.png",
+    "images/abyss-diff.png",
+    "images/dusk-diff.png",
+    "images/cthulhu-terminal.png",
+    "images/abyss-terminal.png",
+    "images/dusk-terminal.png"
+  ],
   "requirements": {
     "paseo": ">=0.23.2"
   }

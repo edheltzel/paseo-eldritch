@@ -5,7 +5,8 @@
   "license": "MIT",
   "files": [
     "paseo-plugin.json",
-    "index.client.ts"
+    "index.client.ts",
+    "images/"
   ],
   "scripts": {
     "typecheck": "tsc --noEmit"
